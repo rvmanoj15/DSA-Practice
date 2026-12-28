@@ -1,4 +1,4 @@
-# Day 05 - Find the Second Largest Element
+# Day 05 - Find the Second Largest Element using python
 # Difficulty: Easy
 # Approach: Single Traversal
 # Time Complexity: O(n)
