@@ -25,3 +25,22 @@ print("Original array:", arr)
 count = remove_duplicates(arr)
 
 print("Array after removing duplicates:", arr[:count])
+
+# Test Cases
+
+test_cases = [
+    ([1, 1, 2, 2, 3], [1, 2, 3]),
+    ([1, 2, 3], [1, 2, 3]),
+    ([1, 1, 1], [1]),
+    ([1], [1]),
+    ([], [])
+]
+
+for input_arr, expected in test_cases:
+    arr_copy = input_arr.copy()
+    count = remove_duplicates(arr_copy)
+    result = arr_copy[:count]
+
+    assert result == expected
+
+print("All test cases passed!")
