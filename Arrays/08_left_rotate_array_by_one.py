@@ -22,3 +22,21 @@ arr = [10, 20, 30, 40, 50]
 
 print("Original array:", arr)
 print("Array after left rotation:", left_rotate(arr))
+
+# Test Cases
+
+test_cases = [
+    ([10, 20, 30, 40], [20, 30, 40, 10]),
+    ([1, 2], [2, 1]),
+    ([5], [5]),
+    ([], []),
+    ([0, 0, 0], [0, 0, 0])
+]
+
+for input_arr, expected in test_cases:
+    arr_copy = input_arr.copy()
+    result = left_rotate(arr_copy)
+
+    assert result == expected
+
+print("All test cases passed!")
